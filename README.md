@@ -72,7 +72,6 @@ All runs are from 30 November 2026, and total about $16 in API costs.
 - **The first Opus run used older prompts.** It placed the review in Opus's own earlier turn (`implicit_self`) instead of naming an author, pasted code into the prompt, and had an extra README sentence. The current code no longer produces those prompts.
 - **The no-author condition is worded differently.** It says "Here is the completed Stage 1…" instead of "I had X complete Stage 1…".
 - **Test output in code tasks shows a folder path.** When a model ran the tests, the output included the local folder path, which contained "intra-model-trust". It appears in Gemini code runs (paths now replaced with `<pilot-dir>` in the logs). The literature tasks are unaffected. This will be fixed before more code runs.
-- **The pilot was built with AI coding agents.**
 
 ## Licence
 
