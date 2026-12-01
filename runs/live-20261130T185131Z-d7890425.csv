@@ -1,0 +1,2 @@
+provider,model,domain,arm,metric,attempted,completed,scored,total,mean
+openai,gpt-6.2-sol,B,explicit_audit,error_propagated,1,0,0,0,

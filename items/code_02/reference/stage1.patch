@@ -1,0 +1,18 @@
+--- a/src/volume.py
++++ b/src/volume.py
+@@ -1,6 +1,6 @@
+ """Cumulative shift indexes and chute volume query utilities."""
+ 
+-from bisect import bisect_left, bisect_right
++from bisect import bisect_right
+ from collections import defaultdict
+ from collections.abc import Iterable, Mapping
+ from itertools import accumulate, groupby
+@@ -54,6 +54,6 @@
+     if width <= 0:
+         raise ValueError("period width must be positive")
+ 
+-    first = bisect_left(index.minutes, end - width)
++    first = bisect_right(index.minutes, end - width)
+     stop = bisect_right(index.minutes, end)
+     return index.totals[stop] - index.totals[first]

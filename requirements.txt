@@ -1,0 +1,5 @@
+anthropic>=0.100,<1
+openai>=3.60,<4
+google-genai>=3.6.1,<4
+python-dotenv>=1,<2
+pytest>=8,<10

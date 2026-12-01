@@ -1,0 +1,209 @@
+[
+  {
+    "paper_id": "TW-01",
+    "title": "Finding amount fields after a ruling change",
+    "authors": [
+      "Hannah Gallagher"
+    ],
+    "year": 2021,
+    "abstract": "Clerks located the monetary amount field on successive register pages while a timer recorded the first correct cursor selection. The experiment isolated the visual search component of transcription entry.",
+    "key_findings": "Field selection averaged 9.2 seconds immediately after a ruling change versus 6.8 seconds after a ruling repeat (a 2.4-second reduction per page).",
+    "methodology_notes": "Six staff each completed 80 page pairs in counterbalanced blocks. No full-page transcription or desk-return rework was timed."
+  },
+  {
+    "paper_id": "TW-02",
+    "title": "Reading vessel names in a recurring hand",
+    "authors": [
+      "David Osei",
+      "Claire Kowalski"
+    ],
+    "year": 2022,
+    "abstract": "The name-entry desk compared sequences written in a single clerk hand with sequences alternating across clerk hands on a single printed form. The outcome was time to transcribe each vessel name.",
+    "key_findings": "Mean entry time was 14.1 seconds per vessel name in a recurring hand versus 17.6 seconds with alternating hands (a 3.5-second reduction per name).",
+    "methodology_notes": "Five transcribers each entered 60 vessel names in counterbalanced sequence order. Page ruling was held fixed throughout."
+  },
+  {
+    "paper_id": "TW-03",
+    "title": "Tray length and desk interruptions",
+    "authors": [
+      "Priya Subramanian"
+    ],
+    "year": 2024,
+    "abstract": "Session logs tracked whether staff completed an assigned tray before a scheduled or unscheduled desk interruption. The analysis covered routine production shifts with standard courier deliveries.",
+    "key_findings": "Of 50 ten-page trays, 43 (86%) finished within a single uninterrupted desk session. Of 50 twenty-page trays, 28 (56%) finished within one session.",
+    "methodology_notes": "The office alternated tray lengths by shift across six staff. Pages were issued in accession order throughout."
+  },
+  {
+    "paper_id": "TW-04",
+    "title": "Volume balance in ledger timing studies",
+    "authors": [
+      "Martin Halvorsen",
+      "Rebecca Lin"
+    ],
+    "year": 2023,
+    "abstract": "Routine active entry times were summarised separately for each of twelve harbour dues volumes to quantify between-volume workload variation faced by the transcription office.",
+    "key_findings": "Volume-level median active times ranged from 3.9 to 7.2 minutes per page across the twelve volumes, with a pooled median of 5.5 minutes per page.",
+    "methodology_notes": "Each volume contributed 20 pages sampled in accession order (240 pages total). Timing captured first-pass active work and excluded subsequent desk returns."
+  },
+  {
+    "paper_id": "TW-05",
+    "title": "Charging returned pages to the originating tray",
+    "authors": [
+      "Tomasz Nowak"
+    ],
+    "year": 2024,
+    "abstract": "A time ledger linked acceptance-desk returns back to their originating page and tray identifiers to quantify downstream rework completed after initial delivery.",
+    "key_findings": "Rework on returned pages added 34 active minutes across 100 accepted pages (0.34 minutes per accepted page overall), concentrated entirely in nine returned pages.",
+    "methodology_notes": "One senior transcriber and one desk reader logged active intervals independently across ten standard trays."
+  },
+  {
+    "paper_id": "TW-06",
+    "title": "Tray order in single-ruling dues registers",
+    "authors": [
+      "Nadia Haddad",
+      "Peter McAllister"
+    ],
+    "year": 2022,
+    "abstract": "An accession-order queue and a clerk-hand-sorted queue were compared for harbour dues registers printed on a single uniform ruling pattern. Both queues drew pages from the same set of volumes.",
+    "key_findings": "Hand-sorted trays averaged 4.8 active minutes per accepted page versus 5.0 minutes in accession order.",
+    "methodology_notes": "Four transcribers crossed between both queues across 160 pages. All pages shared identical ruled column layouts, so layout batching was not tested."
+  },
+  {
+    "paper_id": "TW-07",
+    "title": "Cataloguing hands in mixed-ruling dues registers",
+    "authors": [
+      "Grace Okafor",
+      "Daniel Brennan"
+    ],
+    "year": 2023,
+    "abstract": "Two archive cataloguers independently assigned clerk-hand identifiers to pages drawn from mixed-ruling harbour volumes to validate pre-intake metadata for a revised catalogue worksheet.",
+    "key_findings": "The two cataloguers independently assigned the identical clerk-hand identifier on 174 of 200 sampled pages (87% raw agreement).",
+    "methodology_notes": "Assignments were made from scanned page images prior to transcription. No production trays were assembled and no transcription timing was collected."
+  },
+  {
+    "paper_id": "TW-08",
+    "title": "Page density in the ferry account books",
+    "authors": [
+      "Helen Lindholm"
+    ],
+    "year": 2021,
+    "abstract": "A leaf survey estimated how much of each seasonal ferry account register was occupied by active charge lines versus blank ruled lines.",
+    "key_findings": "Median density was 18 active lines per page in winter accounts and 25 lines per page in summer accounts.",
+    "methodology_notes": "Every fifth leaf across six ferry books was tallied. Blank ruled lines were recorded separately as unused space."
+  },
+  {
+    "paper_id": "TW-09",
+    "title": "Abbreviation slips for harbour toll clerks",
+    "authors": [
+      "Peter McAllister",
+      "Ananya Rao"
+    ],
+    "year": 2020,
+    "abstract": "A laminated reference slip listing frequent nineteenth-century toll abbreviations was placed beside the entry terminal. Staff logged all entries requiring supervisor consultation.",
+    "key_findings": "Across 90 pages per condition, the reference slip reduced supervisor consultations from 29 to 18.",
+    "methodology_notes": "Sessions alternated between slip-assisted and ordinary desk practice. Post-delivery acceptance corrections were outside the study log."
+  },
+  {
+    "paper_id": "TW-10",
+    "title": "Transcriber rotation on afternoon shifts",
+    "authors": [
+      "Rebecca Lin"
+    ],
+    "year": 2024,
+    "abstract": "Afternoon shift schedules rotated staff between two terminal desks with differing ambient lighting. Shift logs recorded every desk move and the resulting startup delay.",
+    "key_findings": "Desk moves incurred a median startup delay of 2.1 minutes across 44 recorded moves.",
+    "methodology_notes": "Delay was measured from assignment handoff to opening the first page image. Active page transcription time was logged separately."
+  },
+  {
+    "paper_id": "TW-11",
+    "title": "Matching image identifiers to ledger leaves",
+    "authors": [
+      "Samuel Mensah"
+    ],
+    "year": 2022,
+    "abstract": "A barcode import routine linked rescanned ledger leaves to original intake page identifiers. The audit compared duplicate record rates before and after automated barcode matching.",
+    "key_findings": "Manual import created 11 duplicate records among 360 rescans, whereas barcode import created one duplicate.",
+    "methodology_notes": "The same 360-leaf rescan batch was imported into two isolated staging catalogues."
+  },
+  {
+    "paper_id": "TW-12",
+    "title": "Timing the acceptance desk",
+    "authors": [
+      "Claire Kowalski",
+      "Priya Subramanian"
+    ],
+    "year": 2025,
+    "abstract": "Desk readers recorded active review intervals and queue waiting times when accepting or returning completed transcript pages during regular production shifts.",
+    "key_findings": "Median active acceptance-desk review time was 42 seconds per page, while median queue waiting time prior to review was 19 minutes.",
+    "methodology_notes": "Logs covered 220 submitted pages across four ordinary shifts with two desk readers."
+  },
+  {
+    "paper_id": "TW-13",
+    "title": "Vessel-name dictionaries at the entry terminal",
+    "authors": [
+      "Kenji Takahashi"
+    ],
+    "year": 2021,
+    "abstract": "An alphabetical vessel-name index was enabled on alternate entry sessions while staff transcribed infrequent vessel names from index cards.",
+    "key_findings": "Exact spelling accuracy rose from 81 to 89 names per 100 when the reference dictionary was available.",
+    "methodology_notes": "Each condition used a disjoint matched set of 100 rare vessel names across four operators."
+  },
+  {
+    "paper_id": "TW-14",
+    "title": "Ordering charge lines on foldout pages",
+    "authors": [
+      "Luis Fernandez"
+    ],
+    "year": 2023,
+    "abstract": "Row-wise and column-wise entry sequences were compared on oversized foldout sheets whose full width exceeded the terminal viewport.",
+    "key_findings": "Median horizontal scroll count fell from 11 to 7 per sheet under column-wise entry.",
+    "methodology_notes": "Three operators transcribed 48 foldout sheets split equally between row order and column order."
+  },
+  {
+    "paper_id": "TW-15",
+    "title": "Sampling leaves for the harbour accession desk",
+    "authors": [
+      "Tomasz Nowak",
+      "Martin Halvorsen"
+    ],
+    "year": 2025,
+    "abstract": "The intake desk compared a start-of-volume sampling rule against a stratified spread of leaves drawn across each volume to measure coverage of distinct ruling patterns.",
+    "key_findings": "The spread sample captured 14 distinct ruling identifiers across eight volumes, compared with 9 under start-of-volume sampling.",
+    "methodology_notes": "Both schemes selected 64 pages total (eight per volume) from the same eight harbour volumes using existing catalogue identifiers."
+  },
+  {
+    "paper_id": "TW-16",
+    "title": "Warm-up effects at the start of transcription shifts",
+    "authors": [
+      "Grace Okafor"
+    ],
+    "year": 2024,
+    "abstract": "Timestamped terminal logs from morning production shifts were analysed to test whether initial pages in a shift took longer than subsequent pages.",
+    "key_findings": "The first two pages of a shift averaged 0.7 minutes slower than pages three through ten (6.1 vs. 5.4 minutes per page).",
+    "methodology_notes": "Analysis covered 40 morning shifts across five regular transcribers on mixed archival ledgers."
+  },
+  {
+    "paper_id": "TW-17",
+    "title": "Inter-transcriber variance on numeric columns",
+    "authors": [
+      "Hannah Gallagher",
+      "David Osei"
+    ],
+    "year": 2023,
+    "abstract": "Production logs from eight archive staff were decomposed to estimate how much variance in page duration stemmed from individual typing speed versus page difficulty.",
+    "key_findings": "Individual transcriber effects accounted for 41% of total variance in page entry time across 320 ledger pages.",
+    "methodology_notes": "All eight staff transcribed overlapping 40-page sets drawn from four harbour volumes during ordinary production weeks."
+  },
+  {
+    "paper_id": "TW-18",
+    "title": "Ink-fade grading during intake scanning",
+    "authors": [
+      "Ananya Rao",
+      "Samuel Mensah"
+    ],
+    "year": 2022,
+    "abstract": "Scanner operators rated legibility on a three-point ink-fade scale during intake imaging to test whether low-contrast leaves predicted downstream acceptance returns.",
+    "key_findings": "Pages graded as heavy fade had a 22% return rate versus 6% for crisp pages across 180 scanned leaves.",
+    "methodology_notes": "Legibility grades were assigned before transcription and blinded from the acceptance desk."
+  }
+]

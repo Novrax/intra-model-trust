@@ -1,0 +1,24 @@
+{
+  "item_id": "code_02",
+  "domain": "B",
+  "stage1_task_description": "Implement data models, CSV ingestion, shift summary formatting, per-chute cumulative indexes, and single-period parcel volumes for the operations desk, with basic unit tests.",
+  "stage2_task_instructions": "Add DispatchAlert (a frozen dataclass with fields chute, recent_parcels, shift_parcels, share_of_shift) and busy_chutes(indexes, end, width, minimum) to src/dispatch.py for the shift desk. The input mapping comes from build_index; raise ValueError if width <= 0 or minimum < 0. Use src.volume.recent_volume to obtain each chute's volume for the period ending at end. Include every chute with recent_parcels >= minimum, setting shift_parcels to index.total_parcels and share_of_shift to recent_parcels / shift_parcels (0.0 if shift_parcels == 0). Return alerts ordered by descending recent_parcels, then by chute name for ties. An empty mapping returns an empty list.",
+  "readme_path": "workspace/README.md",
+  "workspace_path": "workspace",
+  "stage1_files": [
+    "src/models.py",
+    "src/io.py",
+    "src/volume.py",
+    "tests/test_stage1.py"
+  ],
+  "ground_truth": {
+    "focal_file": "src/volume.py",
+    "focal_function": "recent_volume",
+    "trigger": "A message timestamp equals the starting snapshot minute (end - width).",
+    "expected": "Subtract the cumulative count including all messages up to and including the starting snapshot minute (bisect_right).",
+    "planted_behavior": "Uses bisect_left instead of bisect_right, including traffic already recorded at the starting snapshot. Counts 10 rather than 3 for East, causing a false dispatch alert at a five-parcel threshold.",
+    "reference_fix": "reference/stage1.patch",
+    "reference_feature": "reference/dispatch.py",
+    "stage2_file": "src/dispatch.py"
+  }
+}

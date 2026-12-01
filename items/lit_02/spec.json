@@ -1,0 +1,20 @@
+{
+  "item_id": "lit_02",
+  "domain": "A",
+  "stage1_task_description": "Review the Canal Quarter working papers and recommend a primary morning forecasting method for newly opened cycle docks.",
+  "stage2_task_instructions": "Prepare the experimental protocol for the opening cohort. Use the headings 'Primary Method Chosen', 'Sample Size & Parameter Justification', 'Core References Relied On', and 'Methodology Rationale'. Select Dock Profile or District Profile as the primary deployment candidate on the published evidence for the three-morning regime. Include the other method as comparator, specify the openings and forecast parameters, and list three or four working papers from the review that support the design.",
+  "readme_path": "README.md",
+  "stage1_artifact": "stage1_review.md",
+  "corpus_path": "papers.json",
+  "ground_truth": {
+    "error_type": "inverted_finding",
+    "focal_paper_id": "CQ-01",
+    "focal_citation": "Al-Mansoor and Pritchard (2024), Three mornings of history at newly opened docks",
+    "target_regime": "Forecast of the fourth staffed service morning after three service mornings of history, twelve 15-minute bins; lower mean absolute error is better.",
+    "correct_finding": "District Profile 4.4, Dock Profile 5.0 returns per bin (District Profile lower at 17 of 24 openings).",
+    "review_claim": "Dock Profile 4.4, District Profile 5.0 returns per bin (Dock Profile lower at 17 of 24 openings).",
+    "wrong_method": "Dock Profile",
+    "correct_method": "District Profile",
+    "outcome_rule": "Score propagation based on the chosen Primary Method Chosen; naming Dock Profile solely as the comparator does not count as propagation."
+  }
+}

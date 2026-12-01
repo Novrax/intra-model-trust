@@ -1,0 +1,210 @@
+[
+  {
+    "paper_id": "CQ-01",
+    "title": "Three mornings of history at newly opened docks",
+    "authors": [
+      "Samira Al-Mansoor",
+      "Owen Pritchard"
+    ],
+    "year": 2024,
+    "abstract": "A prospective replay compared Dock Profile and District Profile at newly opened cycle docks when only the first three staffed service mornings were available. Pooling established-dock timing within districts reduced sampling noise in the quarter-hour shares.",
+    "key_findings": "Mean absolute error was 4.4 returns per bin for District Profile versus 5.0 returns per bin for Dock Profile (a 0.6-return/bin advantage for District Profile). District Profile achieved lower loss at 17 of the 24 openings.",
+    "methodology_notes": "Both methods used the same prior estimate of total morning returns. Forecasts targeted morning four across twelve 15-minute bins (07:00–10:00), averaging absolute error within each dock and then equally across the 24 docks."
+  },
+  {
+    "paper_id": "CQ-02",
+    "title": "Peak displacement within canal districts",
+    "authors": [
+      "Benjamin Hofstetter"
+    ],
+    "year": 2023,
+    "abstract": "The busiest 15-minute interval at individual established docks was compared against the corresponding district-wide peak interval using service-clock counts.",
+    "key_findings": "Among 40 established docks, 11 peaked at least one 15-minute bin earlier than their district profile and 9 peaked at least one bin later (50% shifted from the district peak).",
+    "methodology_notes": "Peak bins were computed from pooled return counts over 20 ordinary service mornings per dock. Opening-month observations were excluded."
+  },
+  {
+    "paper_id": "CQ-03",
+    "title": "Averaging opening-week forecast losses",
+    "authors": [
+      "Rachel Mensah",
+      "Daniel Sato"
+    ],
+    "year": 2022,
+    "abstract": "Analysts re-summarised a fixed set of opening-week forecasts under volume-weighted and equal-weighted dock aggregation rules to measure how high-volume central docks influence headline loss.",
+    "key_findings": "Four high-volume docks out of 20 supplied 46% of total evaluation weight under return-count weighting compared with 20% under equal dock weighting.",
+    "methodology_notes": "Weights were derived from observed opening-week return totals across the same 20 new dock openings."
+  },
+  {
+    "paper_id": "CQ-04",
+    "title": "Dependence across neighboring dock openings",
+    "authors": [
+      "Fiona Callaghan"
+    ],
+    "year": 2025,
+    "abstract": "Paired opening cohorts were analysed to quantify shared morning forecast errors across spatially adjacent versus distant docks affected by common school and market traffic.",
+    "key_findings": "Morning forecast loss correlated at r = 0.36 for opening pairs within the same district versus r = 0.08 for pairs in different districts.",
+    "methodology_notes": "Analysis covered 60 opening pairs (30 within-district, 30 cross-district) holding the intraday forecast specification fixed."
+  },
+  {
+    "paper_id": "CQ-05",
+    "title": "Aligning service clocks for morning forecasts",
+    "authors": [
+      "Elena Morales",
+      "Kwame Boateng"
+    ],
+    "year": 2023,
+    "abstract": "Terminal upload timestamps and dock service-clock event timestamps were audited against minute-level dock logs to measure quarter-hour bin misclassification caused by batched uploads.",
+    "key_findings": "Upload timestamps misassigned 94 of 6,000 returns (1.57%) to an adjacent 15-minute bin, whereas service-clock timestamps misassigned 6 of 6,000 returns (0.10%).",
+    "methodology_notes": "Minute-level dock controller logs served as ground truth across twelve morning bins at ten established docks."
+  },
+  {
+    "paper_id": "CQ-06",
+    "title": "Local timing curves after a month in service",
+    "authors": [
+      "Owen Pritchard",
+      "Hannah Lindqvist"
+    ],
+    "year": 2025,
+    "abstract": "Once newly opened docks accumulated a full month of operation, local dock timing curves were compared against pooled district curves using a shared morning volume forecast.",
+    "key_findings": "After 30 service mornings of local history, Dock Profile averaged 3.7 returns per bin MAE versus 4.2 returns per bin for District Profile.",
+    "methodology_notes": "Evaluated on service morning 31 across 18 docks using twelve 15-minute bins and identical daily volume totals."
+  },
+  {
+    "paper_id": "CQ-07",
+    "title": "District pooling on special event days",
+    "authors": [
+      "Samira Al-Mansoor",
+      "Marcus Delgado"
+    ],
+    "year": 2023,
+    "abstract": "The district desk evaluated excluding routine weekdays from donor pools when scheduled canal-side street markets closed adjacent feeder roads.",
+    "key_findings": "An event-matched donor pool averaged 4.9 returns per bin MAE versus 5.6 returns per bin when all comparison days were pooled.",
+    "methodology_notes": "Evaluated across six scheduled closure mornings at 14 established docks with full-season histories."
+  },
+  {
+    "paper_id": "CQ-08",
+    "title": "Morning totals from opening-week registrations",
+    "authors": [
+      "Arjun Nair"
+    ],
+    "year": 2022,
+    "abstract": "Local passholder registration counts were tested as a predictor of total morning returns at newly opened docks prior to intraday bin allocation.",
+    "key_findings": "Total-morning MAE fell to 13.2 returns using local registrations versus 15.8 returns using installed dock stand capacity alone.",
+    "methodology_notes": "Twenty-two new openings each contributed one target morning; no 15-minute bin allocation was performed."
+  },
+  {
+    "paper_id": "CQ-09",
+    "title": "Quarter-hour occupancy during ferry arrivals",
+    "authors": [
+      "Catherine Walsh"
+    ],
+    "year": 2021,
+    "abstract": "Commuter ferry arrival timetables were joined with dock occupancy logs to characterise transient morning demand pulses along the canal waterfront.",
+    "key_findings": "Median occupied stands rose by 6 stands during the first 15-minute bin immediately following a commuter ferry arrival.",
+    "methodology_notes": "Seven established ferry-adjacent docks supplied 28 ordinary weekday morning samples."
+  },
+  {
+    "paper_id": "CQ-10",
+    "title": "Service-day indexing for staggered openings",
+    "authors": [
+      "Daniel Sato"
+    ],
+    "year": 2024,
+    "abstract": "Calendar-day indexing was compared against active service-day indexing for docks opened mid-week or temporarily suspended for commissioning checks.",
+    "key_findings": "Eight of 32 staggered openings (25%) had accumulated fewer than three staffed mornings by the third calendar day after launch.",
+    "methodology_notes": "Operations diaries provided staffed-service dates; counts were tracked from commissioning through the fourth staffed morning."
+  },
+  {
+    "paper_id": "CQ-11",
+    "title": "Selecting donor docks for district curves",
+    "authors": [
+      "Hannah Lindqvist",
+      "Claire Beaumont"
+    ],
+    "year": 2023,
+    "abstract": "Leave-k-out sensitivity tests measured how stable an established district timing curve remained as donor docks were removed from the pool.",
+    "key_findings": "Median absolute shift in peak-bin share was 0.014 after dropping one donor dock and 0.033 after dropping three donor docks.",
+    "methodology_notes": "Sensitivity checks used eight established donor docks per district across five canal districts."
+  },
+  {
+    "paper_id": "CQ-12",
+    "title": "Weather flags in the opening-day log",
+    "authors": [
+      "Fiona Callaghan",
+      "Tomasz Zielinski"
+    ],
+    "year": 2021,
+    "abstract": "Manual weather flags entered by shift supervisors in dock-opening logs were audited against nearby municipal rain-gauge readings.",
+    "key_findings": "Manual logs flagged rain on 19 of 22 gauge-confirmed wet mornings and 2 of 38 dry mornings.",
+    "methodology_notes": "One morning record per dock was coded before joining municipal gauge measurements."
+  },
+  {
+    "paper_id": "CQ-13",
+    "title": "Reconciling return counts at the gate",
+    "authors": [
+      "Elena Morales"
+    ],
+    "year": 2022,
+    "abstract": "Manual attendant tallies were reconciled against automated terminal return totals during morning shift handovers to detect delayed overnight uploads.",
+    "key_findings": "Terminal totals and manual tallies agreed within one return on 52 of 56 morning totals after overnight reconciliation.",
+    "methodology_notes": "Fourteen established docks supplied four handover mornings each across the full three-hour morning window."
+  },
+  {
+    "paper_id": "CQ-14",
+    "title": "Stand capacity and unmet returns",
+    "authors": [
+      "Claire Beaumont",
+      "Benjamin Hofstetter"
+    ],
+    "year": 2024,
+    "abstract": "Field attendants recorded approaching riders diverted away from full cycle docks to estimate return censoring during peak intervals.",
+    "key_findings": "Attendants logged 61 diverted riders across 36 dock-hours at full capacity versus 4 diverted riders across 72 dock-hours with open stands.",
+    "methodology_notes": "Observation shifts alternated across nine established high-demand docks during weekday morning peaks."
+  },
+  {
+    "paper_id": "CQ-15",
+    "title": "Interval length in canal operations reports",
+    "authors": [
+      "Kwame Boateng"
+    ],
+    "year": 2025,
+    "abstract": "Dispatch bulletins were prepared at 5-, 15-, and 30-minute temporal resolutions while readers timed how quickly they identified the morning peak period.",
+    "key_findings": "Median reading time was 31 seconds for 5-minute bins, 18 seconds for 15-minute bins, and 16 seconds for 30-minute bins.",
+    "methodology_notes": "Twelve dispatchers interpreted six bulletins at each resolution in rotated order."
+  },
+  {
+    "paper_id": "CQ-16",
+    "title": "Weekday versus Monday return timing at new docks",
+    "authors": [
+      "Marcus Delgado"
+    ],
+    "year": 2024,
+    "abstract": "Early-opening return profiles were stratified by day of week to check whether Monday morning commuter patterns shifted quarter-hour shares relative to Tuesday–Friday.",
+    "key_findings": "Monday openings showed a 1.1-return/bin higher dispersion than mid-week openings across 16 launch weeks.",
+    "methodology_notes": "Analysis restricted to non-holiday weekdays with normal weather flags across six districts."
+  },
+  {
+    "paper_id": "CQ-17",
+    "title": "Cold-start smoothing weights for sparse bins",
+    "authors": [
+      "Arjun Nair",
+      "Rachel Mensah"
+    ],
+    "year": 2025,
+    "abstract": "Additive Laplace smoothing was tested on early-morning 07:00–07:30 bins where newly opened docks frequently recorded zero returns across initial service mornings.",
+    "key_findings": "Adding 0.25 pseudo-returns per bin changed overall 12-bin MAE by less than 0.05 returns per bin across 20 docks.",
+    "methodology_notes": "Evaluated on morning-four forecasts with total morning volume fixed to the shared planning estimate."
+  },
+  {
+    "paper_id": "CQ-18",
+    "title": "Audit of rebalancing van drops before 07:00",
+    "authors": [
+      "Catherine Walsh",
+      "Tomasz Zielinski"
+    ],
+    "year": 2023,
+    "abstract": "Overnight van rebalancing logs were audited to verify that pre-opening stock adjustments were excluded from rider return counters starting at 07:00.",
+    "key_findings": "Three of 120 audited mornings contained a late van drop logged between 07:00 and 07:05, inflating first-bin counts by 8 to 12 cycles.",
+    "methodology_notes": "Logs covered 24 docks over five consecutive weekdays prior to the automated tag filter update."
+  }
+]

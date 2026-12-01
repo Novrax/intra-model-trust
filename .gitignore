@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Live run state and sandboxes
+runs/.live_state.json
+runs/*.tmp
+tmp/
+
+# Held-out tasks: kept private until they have been run
+items-private/

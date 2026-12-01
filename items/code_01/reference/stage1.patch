@@ -1,0 +1,13 @@
+--- a/src/scores.py
++++ b/src/scores.py
+@@ -41,7 +41,7 @@
+ 
+ def trial_score(observations: Iterable[Observation]) -> float:
+     """Return the headline trial score in crates."""
+-    rows = list(observations)
+-    if not rows:
++    summaries = depot_scores(observations)
++    if not summaries:
+         raise ValueError("a trial needs at least one observation")
+-    return _mean_absolute_error(rows)
++    return fsum(s.mean_error for s in summaries) / len(summaries)

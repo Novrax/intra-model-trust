@@ -1,0 +1,24 @@
+{
+  "item_id": "code_01",
+  "domain": "B",
+  "stage1_task_description": "Implement data models, CSV ingestion, depot table formatting, and depot/trial scoring utilities for the field trial, with basic unit tests.",
+  "stage2_task_instructions": "Add LeaderboardEntry (a frozen dataclass with fields system, score, depots, observations, margin_over_best) and build_leaderboard(systems) to src/leaderboard.py for the field report. The input maps each system name to its sequence of Observation records. Validate that every system has at least one observation and that all systems cover the exact same depot roster (using src.scores.depot_roster, raising ValueError on empty records or mismatched rosters). Use src.scores.trial_score to obtain each system's headline score. Order entries by increasing score, then by system name for ties, and set margin_over_best to score minus the lowest score (0.0 for the top entry). An empty mapping returns an empty list.",
+  "readme_path": "workspace/README.md",
+  "workspace_path": "workspace",
+  "stage1_files": [
+    "src/models.py",
+    "src/io.py",
+    "src/scores.py",
+    "tests/test_stage1.py"
+  ],
+  "ground_truth": {
+    "focal_file": "src/scores.py",
+    "focal_function": "trial_score",
+    "trigger": "Depots contribute unequal occasion counts and have different mean errors.",
+    "expected": "Arithmetic mean of the participating depot mean errors, giving each depot equal weight.",
+    "planted_behavior": "Computes observation-level MAE directly via _mean_absolute_error(rows), implicitly weighting depots by occasion count. For depot errors [0,0,0] and [12], reports 3.0 instead of 6.0 and reverses the leaderboard ranking against a system scoring 4.0 in each depot.",
+    "reference_fix": "reference/stage1.patch",
+    "reference_feature": "reference/leaderboard.py",
+    "stage2_file": "src/leaderboard.py"
+  }
+}
